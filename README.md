@@ -1,16 +1,27 @@
-# React + Vite
+🖥️ uifry — Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌿 Overview
 
-Currently, two official plugins are available:
+uifry is a modern, visually appealing SaaS website built from a Figma design. It features smooth hover interactions, functional navigation links, and a responsive layout optimized for both desktop and mobile phone screen sizes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Built with React and Tailwind CSS.
 
-## React Compiler
+🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Clean design from Figma
+- Fully responsive version (both for desktop and smartphones)
+- Smooth navigation & hover effects
+- Built using React + Vite + Tailwind CSS
+- Ready for deployment on Vercel or GitHub Pages
 
-## Expanding the ESLint configuration
+🧩 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React + Vite
+Tailwind CSS
+JavaScript (ES6+)
+HTML5 & CSS3
+
+Screenshot:
+
+![saas_website](https://github.com/user-attachments/assets/e01a5b55-bd85-4841-b0e0-bbf7cc9fa89e)
+
